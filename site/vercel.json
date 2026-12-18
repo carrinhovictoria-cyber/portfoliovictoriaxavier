@@ -1,1 +1,1 @@
-{"cleanUrls":true,"trailingSlash":false}
+{"cleanUrls":true,"trailingSlash":false,"redirects":[{"source":"/agencia","destination":"/sobre","permanent":true},{"source":"/resultados","destination":"/portfolio","permanent":true}]}
